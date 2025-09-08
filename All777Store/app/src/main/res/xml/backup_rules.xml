@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 排除 WebView 緩存和數據 -->
+    <exclude domain="sharedpref" path="WebViewChromiumPrefs.xml"/>
+    <exclude domain="database" path="webview.db"/>
+    <exclude domain="database" path="webviewCache.db"/>
+    <exclude domain="file" path="app_webview/"/>
+</full-backup-content>
